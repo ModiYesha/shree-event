@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shreesha's 2nd Birthday &amp; Baby Sprinkle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg-cream: #fdf8f1;
+      --card-bg: #ffffff;
+      --terracotta: #b85d3b;
+      --terracotta-dark: #96482b;
+      --marigold: #d99326;
+      --marigold-soft: #fdf2dc;
+      --sage: #5b7a5e;
+      --sage-soft: #edf3ee;
+      --text-main: #2e2620;
+      --text-muted: #6b5e53;
+      --border-soft: #eaded0;
+      --shadow-soft: 0 12px 32px rgba(92, 62, 36, 0.08);
+      --radius-lg: 20px;
+      --radius-md: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-cream);
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(217, 147, 38, 0.12), transparent 36%),
+        radial-gradient(circle at 88% 85%, rgba(91, 122, 94, 0.12), transparent 40%);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding: 24px 16px 56px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-soft);
+      padding: 36px 28px;
+      margin-bottom: 24px;
+    }
+
+    @media (max-width: 520px) {
+      .card {
+        padding: 28px 20px;
+      }
+    }
+
+    /* Typography */
+    h1, h2, h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--text-main);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+      background: var(--marigold-soft);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 6px;
+      background: linear-gradient(90deg, var(--terracotta), var(--marigold), var(--sage));
+    }
+
+    /* Icons Showcase */
+    .icons-showcase {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 18px;
+      margin: 8px auto 22px;
+      flex-wrap: wrap;
+    }
+
+    .icon-frame {
+      width: 195px;
+      max-width: 44%;
+      aspect-ratio: 1 / 1;
+      border-radius: 50%;
+      overflow: hidden;
+      background: #fdf9f1;
+      border: 3px solid var(--marigold-soft);
+      box-shadow: 0 8px 24px rgba(184, 93, 59, 0.14);
+      padding: 4px;
+      transition: transform 0.25s ease;
+    }
+
+    .icon-frame:hover {
+      transform: scale(1.04);
+    }
+
+    .icon-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      display: block;
+    }
+
+    @media (max-width: 480px) {
+      .icons-showcase {
+        gap: 12px;
+      }
+      .icon-frame {
+        width: 145px;
+        max-width: 46%;
+      }
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 5vw, 3rem);
+      margin-bottom: 10px;
+      color: var(--terracotta-dark);
+    }
+
+    .hero-subtitle {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      max-width: 520px;
+      margin: 0 auto 24px;
+    }
+
+    .puja-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--sage-soft);
+      color: var(--sage);
+      font-weight: 600;
+      font-size: 0.92rem;
+      padding: 8px 18px;
+      border-radius: 999px;
+      margin-bottom: 28px;
+    }
+
+    /* Details Grid */
+    .details-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+      text-align: left;
+      margin-bottom: 24px;
+    }
+
+    .detail-box {
+      background: #fcf9f4;
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 16px;
+    }
+
+    .detail-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--terracotta);
+      margin-bottom: 4px;
+    }
+
+    .detail-value {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .detail-sub {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      padding: 12px 22px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+      text-decoration: none;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--terracotta);
+      color: #fff;
+      box-shadow: 0 6px 16px rgba(184, 93, 59, 0.28);
+    }
+
+    .btn-primary:hover {
+      background: var(--terracotta-dark);
+    }
+
+    .btn-secondary {
+      background: #fff;
+      color: var(--terracotta-dark);
+      border: 1.5px solid var(--border-soft);
+    }
+
+    .btn-secondary:hover {
+      background: var(--marigold-soft);
+      border-color: var(--marigold);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    /* Blessing Card Section */
+    .section-title {
+      font-size: 1.75rem;
+      color: var(--terracotta-dark);
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .blessing-note {
+      background: #fcf6ea;
+      border-left: 4px solid var(--marigold);
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      padding: 18px 20px;
+      margin: 18px 0;
+      font-size: 0.96rem;
+    }
+
+    .blessing-note p + p {
+      margin-top: 10px;
+    }
+
+    /* Collapsible Inspiration */
+    .inspiration-toggle {
+      width: 100%;
+      background: var(--sage-soft);
+      color: var(--sage);
+      border: 1px solid #d5e2d6;
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: background-color 0.2s ease;
+    }
+
+    .inspiration-toggle:hover {
+      background: #e2ece3;
+    }
+
+    .inspiration-panel {
+      display: none;
+      margin-top: 12px;
+      padding: 18px;
+      background: #fafaf7;
+      border: 1px dashed #c8d6c9;
+      border-radius: var(--radius-md);
+    }
+
+    .inspiration-panel.open {
+      display: block;
+    }
+
+    .example-block {
+      padding: 12px 0;
+    }
+
+    .example-block:not(:last-child) {
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .example-block strong {
+      color: var(--terracotta-dark);
+      font-size: 0.92rem;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .example-block p {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.12rem;
+      font-style: italic;
+      color: #463a31;
+      line-height: 1.5;
+    }
+
+    /* Form */
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 6px;
+    }
+
+    .optional-tag {
+      font-weight: 400;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      width: 100%;
+      padding: 12px 14px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.95rem;
+      border: 1.5px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      background: #fffdfb;
+      color: var(--text-main);
+      transition: border-color 0.2s ease;
+    }
+
+    input:focus,
+    textarea:focus {
+      outline: none;
+      border-color: var(--terracotta);
+    }
+
+    .radio-group {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    @media (max-width: 480px) {
+      .radio-group {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .radio-card {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 14px;
+      border: 1.5px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      transition: all 0.2s ease;
+      font-weight: 500;
+      font-size: 0.92rem;
+    }
+
+    .radio-card input {
+      accent-color: var(--terracotta);
+      width: 16px;
+      height: 16px;
+    }
+
+    .radio-card.selected {
+      border-color: var(--terracotta);
+      background: #fdf4ee;
+    }
+
+    /* Steppers */
+    .steppers-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .stepper-box {
+      border: 1.5px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #fffdfb;
+    }
+
+    .stepper-controls {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .stepper-btn {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      border: 1px solid var(--border-soft);
+      background: #fff;
+      color: var(--terracotta-dark);
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .stepper-btn:hover {
+      background: var(--marigold-soft);
+    }
+
+    .stepper-count {
+      font-weight: 600;
+      min-width: 18px;
+      text-align: center;
+    }
+
+    .demo-banner {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      background: #f6f0e7;
+      padding: 10px 14px;
+      border-radius: var(--radius-md);
+      margin-bottom: 18px;
+      text-align: center;
+    }
+
+    .form-status {
+      display: none;
+      margin-top: 16px;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      font-size: 0.94rem;
+      text-align: center;
+    }
+
+    .form-status.success {
+      display: block;
+      background: var(--sage-soft);
+      color: #2f4d32;
+      border: 1px solid #c5dac7;
+    }
+
+    .form-status.error {
+      display: block;
+      background: #fdeeee;
+      color: #8d2a2a;
+      border: 1px solid #f5c6c6;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 12px;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+      margin-top: 8px;
+      flex-wrap: wrap;
+    }
+
+    .text-link {
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      text-decoration: underline;
+      cursor: pointer;
+      font-size: 0.82rem;
+      font-family: inherit;
+    }
+
+    .text-link:hover {
+      color: var(--terracotta-dark);
+    }
+
+    /* Modal (Host View) */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(46, 38, 32, 0.55);
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: #fff;
+      border-radius: var(--radius-lg);
+      max-width: 680px;
+      width: 100%;
+      max-height: 85vh;
+      overflow-y: auto;
+      padding: 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .stat-card {
+      background: #fcf6ea;
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 12px;
+      text-align: center;
+    }
+
+    .stat-num {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--terracotta-dark);
+    }
+
+    .stat-label {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+      margin-bottom: 16px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    th {
+      background: #faf5ee;
+      font-weight: 600;
+    }
+
+    .empty-state {
+      text-align: center;
+      color: var(--text-muted);
+      padding: 20px 0;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Hero Card -->
+    <section class="card hero">
+      <div class="eyebrow">Double the Joy &bull; Double the Blessings</div>
+
+      <!-- Both Custom Icons -->
+      <div class="icons-showcase">
+        <div class="icon-frame">
+          <img src="Shreesha second bday icon.jpeg" alt="Shreesha's 2nd Birthday Icon" />
+        </div>
+        <div class="icon-frame">
+          <img src="baby spinkle.jpeg" alt="Shreesha's 2nd Birthday & Baby Sprinkle Family Icon" />
+        </div>
+      </div>
+
+      <h1>Shreesha’s 2nd Birthday &amp; Baby Sprinkle</h1>
+      <p class="hero-subtitle">
+        Our hearts are full as Shreesha turns 2 and we prepare to welcome a new little soul into our family. Please join us for a morning of prayers, love, and laughter.
+      </p>
+      <div class="puja-badge">🪔 Vardhaman &amp; Markandeya Puja</div>
+
+      <div class="details-grid">
+        <div class="detail-box">
+          <div class="detail-label">Date</div>
+          <div class="detail-value">Saturday, 16th January</div>
+          <div class="detail-sub">2027</div>
+        </div>
+        <div class="detail-box">
+          <div class="detail-label">Time</div>
+          <div class="detail-value">10:00 AM onwards</div>
+          <div class="detail-sub">Followed by Prasadi</div>
+        </div>
+        <div class="detail-box">
+          <div class="detail-label">Venue</div>
+          <div class="detail-value">410 McLevin Ave</div>
+          <div class="detail-sub">Scarborough, ON M1B 5J5<br />PH03 &bull; Buzzer: 9127</div>
+        </div>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#rsvp" class="btn btn-primary">RSVP Now</a>
+        <button type="button" class="btn btn-secondary" id="addToCalendarHero">
+          📅 Add to Calendar
+        </button>
+      </div>
+    </section>
+
+    <!-- Special Request: Handwritten Blessing Card -->
+    <section class="card">
+      <h2 class="section-title">No Gifts, Please 💛</h2>
+      <p style="text-align: center; color: var(--text-muted); font-size: 0.95rem;">
+        Your presence and blessings are the greatest gift we could ask for.
+      </p>
+
+      <div class="blessing-note">
+        <p>
+          Instead of gifts, we would love something we can cherish forever: a <strong>handwritten blessing card</strong> sharing a <strong>virtue you admire the most</strong>.
+        </p>
+        <p>
+          It can be a letter, a poem, or a heartfelt message in your choice of language. Feel free to color it, draw, design it, or even use AI for inspiration—the only request is that it’s <strong>handwritten</strong>. And just because it’s handwritten, don’t keep it short! Say your blessings out loud—be proud, creative, and pour your heart into it.
+        </p>
+      </div>
+
+      <button
+        type="button"
+        class="inspiration-toggle"
+        id="inspirationToggle"
+        aria-expanded="false"
+        aria-controls="inspirationPanel"
+      >
+        <span>Need Inspiration? See 3 Examples</span>
+        <span id="toggleArrow">▾</span>
+      </button>
+
+      <div class="inspiration-panel" id="inspirationPanel">
+        <div class="example-block">
+          <strong>1. Curiosity &amp; Wonder (inspired by Dattatreya):</strong>
+          <p>
+            “Every butterfly, river, and shining star has a secret lesson to share if you watch closely. May you grow up with the curiosity of a bumblebee, the joy of the open sky, and a heart full of wonder. Keep looking at the world with bright, playful eyes—the best teachers are all around you!”
+          </p>
+        </div>
+
+        <div class="example-block">
+          <strong>2. Gentle Self-Mastery &amp; Discipline (Bhagavad Gita, Ch. 6.5):</strong>
+          <p>
+            “The Gita reminds us that our greatest friend—and our greatest teacher—lives right inside us. May you learn the art of guiding your own heart with kindness and strength. When things feel tempting or tricky, may you pause, take a deep breath, and choose the path that makes your spirit proud. With steady habits and a joyful heart, there is nothing you cannot grow into!”
+          </p>
+        </div>
+
+        <div class="example-block">
+          <strong>3. Awareness (Mindfulness &amp; Presence):</strong>
+          <p>
+            “In a world that rushes by, the real magic belongs to those who pause, listen, and truly see. May you walk through life with wide-open eyes and a present heart—noticing the gentle breeze, the warmth of a friend’s smile, and the quiet wisdom hidden in everyday moments. Stay awake to the beauty right in front of you, and life will always feel full of wonder!”
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- RSVP Form -->
+    <section class="card" id="rsvp">
+      <h2 class="section-title">RSVP</h2>
+      <p style="text-align: center; color: var(--text-muted); font-size: 0.94rem; margin-bottom: 18px;">
+        Please let us know if you can join us so we can plan Prasadi comfortably.
+      </p>
+
+      <div class="demo-banner" id="modeBanner">
+        Demo Mode active — RSVPs are saved locally in this browser. Connect a Google Apps Script URL in the code to save directly to Google Sheets.
+      </div>
+
+      <form id="rsvpForm">
+        <div class="form-group">
+          <label for="guestName">Full Name / Family Name *</label>
+          <input
+            type="text"
+            id="guestName"
+            name="guestName"
+            placeholder="e.g., Poojan & Niyati Family"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label>Will you be joining us? *</label>
+          <div class="radio-group">
+            <label class="radio-card selected" id="attendYesLabel">
+              <input type="radio" name="attendance" value="Attending" checked />
+              <span>Yes, joyfully attending!</span>
+            </label>
+            <label class="radio-card" id="attendNoLabel">
+              <input type="radio" name="attendance" value="Declined" />
+              <span>Sorry, can’t make it</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group" id="guestCountsGroup">
+          <div class="steppers-row">
+            <div>
+              <label>Adults</label>
+              <div class="stepper-box">
+                <span>Count</span>
+                <div class="stepper-controls">
+                  <button type="button" class="stepper-btn" data-target="adults" data-delta="-1">−</button>
+                  <span class="stepper-count" id="adultsCount">2</span>
+                  <button type="button" class="stepper-btn" data-target="adults" data-delta="1">+</button>
+                </div>
+              </div>
+            </div>
+            <div>
+              <label>Kids</label>
+              <div class="stepper-box">
+                <span>Count</span>
+                <div class="stepper-controls">
+                  <button type="button" class="stepper-btn" data-target="kids" data-delta="-1">−</button>
+                  <span class="stepper-count" id="kidsCount">0</span>
+                  <button type="button" class="stepper-btn" data-target="kids" data-delta="1">+</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="contact">Email or Phone <span class="optional-tag">(Optional)</span></label>
+          <input
+            type="text"
+            id="contact"
+            name="contact"
+            placeholder="e.g., name@email.com or 416-555-0123"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="note">Message / Note <span class="optional-tag">(Optional)</span></label>
+          <textarea
+            id="note"
+            name="note"
+            rows="3"
+            placeholder="Any dietary notes or a quick note for Shreesha..."
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%;" id="submitBtn">
+          Send RSVP
+        </button>
+      </form>
+
+      <div class="form-status" id="formStatus"></div>
+    </section>
+
+    <footer>
+      <p>With love &amp; gratitude — celebrating Shreesha &amp; our baby-to-be 💛</p>
+      <div class="footer-links">
+        <button type="button" class="text-link" id="addToCalendarFooter">Add to Calendar (.ics)</button>
+        <button type="button" class="text-link" id="openHostViewBtn">Host View (Demo RSVPs)</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Host View Modal -->
+  <div class="modal-backdrop" id="hostModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 style="font-size: 1.5rem;">Host RSVP Dashboard (Local Demo)</h3>
+        <button type="button" class="btn btn-secondary" id="closeHostModal" style="padding: 6px 14px; font-size: 0.82rem;">Close</button>
+      </div>
+
+      <div class="stats-row">
+        <div class="stat-card">
+          <div class="stat-num" id="statResponses">0</div>
+          <div class="stat-label">Responses</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" id="statAdults">0</div>
+          <div class="stat-label">Adults Attending</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" id="statKids">0</div>
+          <div class="stat-label">Kids Attending</div>
+        </div>
+      </div>
+
+      <div id="rsvpTableContainer"></div>
+
+      <div style="display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap;">
+        <button type="button" class="btn btn-secondary" id="clearDemoBtn" style="font-size: 0.85rem; padding: 8px 16px;">Clear Local Data</button>
+        <button type="button" class="btn btn-primary" id="downloadCsvBtn" style="font-size: 0.85rem; padding: 8px 16px;">Download CSV</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * GOOGLE SHEETS CONNECTION
+     * Paste your deployed Google Apps Script Web App URL below to send live RSVPs
+     * directly into your Google Sheet. Leave empty ("") for local Demo Mode.
+     */
+    const GOOGLE_SCRIPT_URL = "";
+
+    const STORAGE_KEY = "shreesha_rsvp_demo_entries";
+
+    // Update banner if live URL is configured
+    const modeBanner = document.getElementById("modeBanner");
+    if (GOOGLE_SCRIPT_URL.trim() !== "") {
+      modeBanner.textContent = "Live RSVP mode enabled — responses are saved directly to our guest list.";
+    }
+
+    // Inspiration accordion toggle
+    const inspirationToggle = document.getElementById("inspirationToggle");
+    const inspirationPanel = document.getElementById("inspirationPanel");
+    const toggleArrow = document.getElementById("toggleArrow");
+
+    inspirationToggle.addEventListener("click", () => {
+      const isOpen = inspirationPanel.classList.toggle("open");
+      inspirationToggle.setAttribute("aria-expanded", String(isOpen));
+      toggleArrow.textContent = isOpen ? "▴" : "▾";
+    });
+
+    // Attendance radio styling & toggle counts
+    const attendRadios = document.querySelectorAll('input[name="attendance"]');
+    const attendYesLabel = document.getElementById("attendYesLabel");
+    const attendNoLabel = document.getElementById("attendNoLabel");
+    const guestCountsGroup = document.getElementById("guestCountsGroup");
+
+    attendRadios.forEach((radio) => {
+      radio.addEventListener("change", () => {
+        const attending = radio.value === "Attending" && radio.checked;
+        attendYesLabel.classList.toggle("selected", attending);
+        attendNoLabel.classList.toggle("selected", !attending);
+        guestCountsGroup.style.display = attending ? "block" : "none";
+      });
+    });
+
+    // Stepper controls
+    let adults = 2;
+    let kids = 0;
+    const adultsCountEl = document.getElementById("adultsCount");
+    const kidsCountEl = document.getElementById("kidsCount");
+
+    document.querySelectorAll(".stepper-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = btn.dataset.target;
+        const delta = parseInt(btn.dataset.delta, 10);
+        if (target === "adults") {
+          adults = Math.max(1, Math.min(20, adults + delta));
+          adultsCountEl.textContent = adults;
+        } else {
+          kids = Math.max(0, Math.min(20, kids + delta));
+          kidsCountEl.textContent = kids;
+        }
+      });
+    });
+
+    // Local storage helpers
+    function getStoredRsvps() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+      } catch {
+        return [];
+      }
+    }
+
+    function saveStoredRsvp(entry) {
+      const existing = getStoredRsvps();
+      existing.unshift(entry);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(existing));
+    }
+
+    // Form submission
+    const rsvpForm = document.getElementById("rsvpForm");
+    const formStatus = document.getElementById("formStatus");
+    const submitBtn = document.getElementById("submitBtn");
+
+    rsvpForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      formStatus.className = "form-status";
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Sending...";
+
+      const attendance = document.querySelector('input[name="attendance"]:checked').value;
+      const entry = {
+        timestamp: new Date().toLocaleString(),
+        name: document.getElementById("guestName").value.trim(),
+        attendance,
+        adults: attendance === "Attending" ? adults : 0,
+        kids: attendance === "Attending" ? kids : 0,
+        contact: document.getElementById("contact").value.trim(),
+        note: document.getElementById("note").value.trim()
+      };
+
+      try {
+        if (GOOGLE_SCRIPT_URL.trim() !== "") {
+          await fetch(GOOGLE_SCRIPT_URL, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(entry)
+          });
+        } else {
+          saveStoredRsvp(entry);
+        }
+
+        formStatus.className = "form-status success";
+        formStatus.innerHTML =
+          attendance === "Attending"
+            ? `Thank you, <strong>${escapeHtml(entry.name)}</strong>! We can’t wait to celebrate with you and read your handwritten blessing card. 💛`
+            : `Thank you for letting us know, <strong>${escapeHtml(entry.name)}</strong>. We’ll miss you and truly appreciate your warm wishes!`;
+
+        rsvpForm.reset();
+        adults = 2;
+        kids = 0;
+        adultsCountEl.textContent = adults;
+        kidsCountEl.textContent = kids;
+        attendYesLabel.classList.add("selected");
+        attendNoLabel.classList.remove("selected");
+        guestCountsGroup.style.display = "block";
+      } catch (err) {
+        formStatus.className = "form-status error";
+        formStatus.textContent = "Something went wrong while saving your RSVP. Please try again.";
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Send RSVP";
+      }
+    });
+
+    function escapeHtml(str) {
+      return str
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    // Add to Calendar (.ics)
+    function downloadIcs() {
+      const icsContent = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "PRODID:-//Shreesha 2nd Birthday & Baby Sprinkle//EN",
+        "BEGIN:VEVENT",
+        "UID:shreesha-2nd-bday-20270116@celebration",
+        "DTSTAMP:20261226T120000Z",
+        "DTSTART:20270116T100000",
+        "DTEND:20270116T130000",
+        "SUMMARY:Shreesha's 2nd Birthday & Baby Sprinkle (Vardhaman & Markandeya Puja)",
+        "DESCRIPTION:Join us for Vardhaman & Markandeya Puja followed by Prasadi. No gifts please—bring a handwritten blessing card sharing a virtue you admire the most!",
+        "LOCATION:410 McLevin Ave, Scarborough, ON M1B 5J5 (PH03, Buzzer 9127)",
+        "END:VEVENT",
+        "END:VCALENDAR"
+      ].join("\r\n");
+
+      const blob = new Blob([icsContent], { type: "text/calendar;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "Shreesha-2nd-Birthday-Baby-Sprinkle.ics";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    document.getElementById("addToCalendarHero").addEventListener("click", downloadIcs);
+    document.getElementById("addToCalendarFooter").addEventListener("click", downloadIcs);
+
+    // Host View Modal
+    const hostModal = document.getElementById("hostModal");
+    const rsvpTableContainer = document.getElementById("rsvpTableContainer");
+
+    function renderHostView() {
+      const list = getStoredRsvps();
+      const totalAdults = list.reduce((sum, r) => sum + (Number(r.adults) || 0), 0);
+      const totalKids = list.reduce((sum, r) => sum + (Number(r.kids) || 0), 0);
+
+      document.getElementById("statResponses").textContent = list.length;
+      document.getElementById("statAdults").textContent = totalAdults;
+      document.getElementById("statKids").textContent = totalKids;
+
+      if (list.length === 0) {
+        rsvpTableContainer.innerHTML = `<div class="empty-state">No local RSVPs yet. Submit the form once to see how it tracks here.</div>`;
+        return;
+      }
+
+      const rows = list
+        .map(
+          (r) => `
+          <tr>
+            <td><strong>${escapeHtml(r.name)}</strong></td>
+            <td>${escapeHtml(r.attendance)}</td>
+            <td>${r.adults}</td>
+            <td>${r.kids}</td>
+            <td>${escapeHtml(r.contact || "—")}</td>
+            <td>${escapeHtml(r.note || "—")}</td>
+          </tr>`
+        )
+        .join("");
+
+      rsvpTableContainer.innerHTML = `
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Status</th>
+              <th>Adults</th>
+              <th>Kids</th>
+              <th>Contact</th>
+              <th>Note</th>
+            </tr>
+          </thead>
+          <tbody>${rows}</tbody>
+        </table>
+      `;
+    }
+
+    document.getElementById("openHostViewBtn").addEventListener("click", () => {
+      renderHostView();
+      hostModal.classList.add("open");
+    });
+
+    document.getElementById("closeHostModal").addEventListener("click", () => {
+      hostModal.classList.remove("open");
+    });
+
+    hostModal.addEventListener("click", (e) => {
+      if (e.target === hostModal) hostModal.classList.remove("open");
+    });
+
+    document.getElementById("clearDemoBtn").addEventListener("click", () => {
+      localStorage.removeItem(STORAGE_KEY);
+      renderHostView();
+    });
+
+    document.getElementById("downloadCsvBtn").addEventListener("click", () => {
+      const list = getStoredRsvps();
+      const headers = ["Timestamp", "Name", "Attendance", "Adults", "Kids", "Contact", "Note"];
+      const csvRows = [headers.join(",")];
+      list.forEach((r) => {
+        const vals = [r.timestamp, r.name, r.attendance, r.adults, r.kids, r.contact, r.note].map(
+          (v) => `"${String(v || "").replace(/"/g, '""')}"`
+        );
+        csvRows.push(vals.join(","));
+      });
+      const blob = new Blob([csvRows.join("\n")], { type: "text/csv;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "Shreesha-RSVP-List.csv";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    });
+  </script>
+</body>
+</html>
